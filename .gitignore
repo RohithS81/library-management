@@ -1,0 +1,52 @@
+# Gradle
+.gradle
+build/
+
+# IDE
+.idea/
+*.iml
+*.iws
+.project
+.settings/
+.classpath
+.factorypath
+
+# External tools
+# External tools
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#secrets
+.env
+.env.local
+.env.*.local
+secrets/
+*.jks
+*.keystore
+
+# Editor / IDE
+.vscode/
+
+# Generated / temporary
+generated/
+tmp/
+out/
+build/generated/
+
+# Java build outputs and binaries
+*.class
+*.jar
+*.war
+*.ear
+!gradle/wrapper/gradle-wrapper.jar
+
+# Test / coverage
+jacoco.exec
+coverage/
+build/reports/
+build/test-results/
